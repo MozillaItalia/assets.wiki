@@ -1,4 +1,4 @@
-I nostri gruppi e comportamenti cercano di aderire quanto più possibile alle governance generali di Mozilla.
+I nostri gruppi e comportamenti cercano di aderire quanto più possibile alle [governance generali di Mozilla](https://www.mozilla.org/en-US/about/governance/policies/).
 
 In aggiunta, abbiamo dieci semplici regole in vigore nei nostri gruppi:
 1. **Mantenere il rispetto**: verso gli utenti e verso gli admin. Siamo tutti una grande famiglia, cerchiamo di non litigare!
